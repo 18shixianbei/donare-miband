@@ -1,0 +1,676 @@
+[
+ {
+  "background": "bg_0038.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "人一生会死两次"
+   },
+   {
+    "character": "",
+    "text": "一次是生命走到尽头的时候"
+   },
+   {
+    "character": "",
+    "text": "第二次，是存在被遗忘的时候"
+   },
+   {
+    "character": "",
+    "text": "颅咽发芽肿瘤"
+   },
+   {
+    "character": "",
+    "text": "俗称「开花病」"
+   },
+   {
+    "character": "",
+    "text": "据说是每千万人中才有一例的罕见病。"
+   },
+   {
+    "character": "",
+    "text": "颅咽部位长出花种般的肿瘤，终有一日会冲破大脑、绽放花朵，夺走性命。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0012.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "我马上就要死了。"
+   },
+   {
+    "character": "",
+    "text": "被这种绝症侵蚀，什么都做不成，什么都留不下，就这样死去。"
+   },
+   {
+    "character": "",
+    "text": "没有家人，没有亲戚。也没有恋人。"
+   },
+   {
+    "character": "",
+    "text": "孤零零地活在这世上，就是我。"
+   },
+   {
+    "character": "",
+    "text": "我到底是为了什么才出生的呢。"
+   },
+   {
+    "character": "",
+    "text": "呐，谁来告诉我啊。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0120.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "在医院吃完午饭，我回到了自己的病房。"
+   },
+   {
+    "character": "ツバサ",
+    "text": "又是无聊透顶的一天开始了。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "※点击左上角的探索结束按钮，剧情就会推进。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "dialogues": [],
+  "choices": [
+   {
+    "text": "抽屉",
+    "nextScene": 1,
+    "top": 95
+   },
+   {
+    "text": "病历",
+    "nextScene": 25,
+    "top": 157
+   },
+   {
+    "text": "窗户",
+    "nextScene": 33,
+    "top": 219
+   },
+   {
+    "text": "枕头",
+    "nextScene": 37,
+    "top": 281
+   },
+   {
+    "text": "床下",
+    "nextScene": 39,
+    "top": 343
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "是个带三个抽屉的柜子"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "dialogues": [],
+  "choices": [
+   {
+    "text": "１段目",
+    "nextScene": 1,
+    "top": 95
+   },
+   {
+    "text": "２段目",
+    "nextScene": 3,
+    "top": 157
+   },
+   {
+    "text": "３段目",
+    "nextScene": 5,
+    "top": 219
+   },
+   {
+    "text": "算了",
+    "nextScene": 9,
+    "top": 281
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "里面放着奶奶和爷爷的遗物。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0120.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「好像是结婚戒指。卖掉的话应该能值不少钱」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「不过嘛，我也不会去卖，而且钱也没地方花」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "里面放着昨天哀川带来的小说。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0118.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「这个主角，真让人火大」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「整天喊着想死想死的，一直丧着个脸……真当自己是谁啊？」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「明明家人、朋友、恋人、社会地位，什么都有」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「而我连那个起跑线都站不上去……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "里面放着花牌和将棋。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0120.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「高中那会儿，还跟哀川和富士君一起玩过这些呢……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0131.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「我当时不肯上学，所以他们两个才来我家陪我」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「好开心啊……好想回到那时候」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0135.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「富士君，现在过得怎么样呢。好想见他啊」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "dialogues": [],
+  "choices": [
+   {
+    "text": "抽屉",
+    "nextScene": 1,
+    "top": 95
+   },
+   {
+    "text": "病历",
+    "nextScene": 3,
+    "top": 157
+   },
+   {
+    "text": "窗户",
+    "nextScene": 5,
+    "top": 219
+   },
+   {
+    "text": "枕头",
+    "nextScene": 9,
+    "top": 281
+   },
+   {
+    "text": "床下",
+    "nextScene": 11,
+    "top": 343
+   },
+   {
+    "text": "探索終了",
+    "nextScene": 14,
+    "top": 405
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "是个带三个抽屉的柜子"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "dialogues": []
+ },
+ {
+  "background": "bg_0039.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "上面写着关于开花病的说明。"
+   },
+   {
+    "character": "",
+    "text": "手上的资料有两份。",
+    "toScenes": 1
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "dialogues": []
+ },
+ {
+  "background": "bg_0039.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "电视上在重播恋爱剧。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0135.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「我啊，不管多喜欢对方，一旦对方对我产生恋爱情感，就会一下子冷掉呢」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0120.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「会喜欢我这种一无是处的废物……看来对方说到底也就那个水平的人嘛～」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0135.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「唉……我果然不适合谈恋爱」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "手机被随手扔在床上。"
+   },
+   {
+    "character": "",
+    "text": "今天是7月25日，星期五。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0135.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「我平时联系的，也就只有遗物整理师和来看我的哀川了」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「去看看同龄人在社交软件上过得怎么样，这种事我怎么都做不到」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "小学时就一直很喜欢的动画角色的手办，放在被子下面。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0116.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「金发不良少年真的很棒啊！」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0113.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「真是一辈子的本命啊」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "上面写着关于开花病的说明。"
+   },
+   {
+    "character": "",
+    "text": "手上的资料有两份。",
+    "toScenes": 1
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "dialogues": [],
+  "choices": [
+   {
+    "text": "〇開花病（頭蓋咽頭発芽腫瘍）",
+    "nextScene": 1,
+    "top": 95
+   },
+   {
+    "text": "〇開花病患者特別手当",
+    "nextScene": 5,
+    "top": 157
+   },
+   {
+    "text": "不读",
+    "nextScene": 7,
+    "top": 219
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "上面写着开花病的说明。"
+   },
+   {
+    "character": "",
+    "text": "１.\t颅咽部位会长出花种般的肿瘤。约花两年时间逐渐成长，最终冲破大脑开出花朵，致人死亡。"
+   },
+   {
+    "character": "",
+    "text": "２.\t目前的治疗手段，只有通过手术将肿瘤一并切除。此外，手术成功的案例为零。"
+   },
+   {
+    "character": "",
+    "text": "３.因发芽而死亡的患者，有向国家医疗机构捐献遗体的义务。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0118.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「一查出患病就强制住院，说实话完全搞不懂。侵犯人权也该有个限度。」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「听说包括我在内，至今一共只有9名患者，但主治医生说他们全都脑死了」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0120.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「我试过想起诉，可没有一个律师愿意接」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「嘛，我也没钱，这也难怪」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0118.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「还有，关于病症的说明就只有这么点，总感觉有点猫腻呢」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「那个烂医生绝对有事瞒着我」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "每月发放20万的制度。"
+   },
+   {
+    "character": "ツバサ",
+    "text": "好像类似残障年金。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0120.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「不用工作就能拿钱的话，那倒也不错～就这种感觉吧」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「不过，既然完全禁止外出，这点补偿总得给吧」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "电视上在重播恋爱剧。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0135.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「我啊，不管多喜欢对方，一旦对方对我产生恋爱情感，就会一下子冷掉呢」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0120.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「会喜欢我这种一无是处的废物……看来对方说到底也就那个水平的人嘛～」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0135.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「唉……我果然不适合谈恋爱」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "手机被随手扔在床上。"
+   },
+   {
+    "character": "",
+    "text": "今天是7月25日，星期五。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0135.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「我平时联系的，也就只有遗物整理师和来看我的哀川了」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「去看看同龄人在社交软件上过得怎么样，这种事我怎么都做不到」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "小学时就一直很喜欢的动画角色的手办，放在被子下面。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0116.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「金发不良少年真的很棒啊！」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0113.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「真是一辈子的本命啊」"
+   }
+  ]
+ }
+]
