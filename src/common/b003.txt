@@ -1,0 +1,459 @@
+[
+ {
+  "background": "bg_0038.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "午後10時。"
+   },
+   {
+    "character": "",
+    "text": "下班后，我为了和朋友喝酒，去了常去的那家居酒屋。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0018.png",
+  "Img": "spr_0080.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「嗯——咦，还没来？」"
+   },
+   {
+    "character": "哀川",
+    "text": "「平时都是那家伙先到的……今天是在加班吗」"
+   },
+   {
+    "character": "",
+    "text": "「哀川，辛苦啦～」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0018.png",
+  "Img": "spr_0075.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「啊，富士，辛苦了」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0018.png",
+  "Img": "spr_0049.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "「哎呀～抱歉！刚才有点手忙脚乱……要是会晚就该先联系你的」"
+   },
+   {
+    "character": "哀川",
+    "text": "「我也刚到，完全没事」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0018.png",
+  "Img": "spr_0042.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "「先来杯生啤可以吗？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0018.png",
+  "Img": "spr_0076.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「我要可乐沙瓦吧」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0018.png",
+  "Img": "spr_0055.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "「真是没配合的家伙，第一杯就喝生啤啦」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0018.png",
+  "Img": "spr_0042.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "「好啦好啦，不好意思——！！点单麻烦一下——！」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0018.png",
+  "Img": "spr_0080.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "「哀川，跟一叶酱最近怎么样？顺利吗？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0018.png",
+  "Img": "spr_0079.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「哎呀……最近工作太忙，有点没怎么陪她……可能吧」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0018.png",
+  "Img": "spr_0051.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "「哎呀呀～」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0018.png",
+  "Img": "spr_0086.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「不过！下下周说想看的电影，我已经答应陪她去了！大概没问题！！」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0018.png",
+  "Img": "spr_0042.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "「尽量别惹她生气吧」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0018.png",
+  "Img": "spr_0085.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「这么说来你那边呢？」"
+   },
+   {
+    "character": "フジ",
+    "text": "「跟她在那个公寓一起住了大概2年了，倒是相处得挺好。关系挺稳定的」"
+   },
+   {
+    "character": "フジ",
+    "text": "「家务也好好分工，我工作晚的时候堇会替我做好多事。真是帮大忙了」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0018.png",
+  "Img": "spr_0079.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「哇～～～～～真好啊～～～～」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0018.png",
+  "Img": "spr_0055.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "「不过她也会因为一些小事突然炸毛，有时候真搞不懂」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0018.png",
+  "Img": "spr_0086.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「就是就是～！真的搞不清什么会踩雷」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0018.png",
+  "Img": "spr_0058.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "「正是岁数上的女人，真是太难搞了……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0018.png",
+  "Img": "spr_0051.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "「啊，完全换个话题，最近翼酱怎么样了」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0018.png",
+  "Img": "spr_0079.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「诶，嗯——她怎么样了呢」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0018.png",
+  "Img": "spr_0083.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "（翼让我别把生病的事告诉富士……）"
+   },
+   {
+    "character": "フジ",
+    "text": "「好不容易买了手机，本想跟她交换联系方式的，结果她好像已经不住那房子了」"
+   },
+   {
+    "character": "哀川",
+    "text": "「……那房子，已经被退租了吧」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0018.png",
+  "Img": "spr_0049.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "「要搬家至少通知一声啊……」"
+   },
+   {
+    "character": "フジ",
+    "text": "「现在不知道在哪儿做什么呢……可别是抑郁了才好」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0018.png",
+  "Img": "spr_0075.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「她说不定意外地还挺硬朗地活着呢？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0018.png",
+  "Img": "spr_0042.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "「嘛，我也有这种感觉」"
+   },
+   {
+    "character": "フジ",
+    "text": "「年底同学会什么的能见到吧？不知道啦」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0018.png",
+  "Img": "spr_0083.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「是吗……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0018.png",
+  "Img": "spr_0080.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「啊」"
+   },
+   {
+    "character": "哀川",
+    "text": "「话说，那之后跟你爸妈怎么样？没什么问题吧？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0018.png",
+  "Img": "spr_0052.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "「啊，我妈还被关在牢里。感觉她一辈子都出不来了，真是可惜」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0018.png",
+  "Img": "spr_0048.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "「我爸从高中毕业就没联系了。现在连脸都不想见」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0018.png",
+  "Img": "spr_0083.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「那个……你背上的伤没事吗？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0018.png",
+  "Img": "spr_0051.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "「前段时间总算攒够钱了，好好做了手术」"
+   },
+   {
+    "character": "フジ",
+    "text": "「那时候谢谢你藏着我，真是打心底感谢你」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0018.png",
+  "Img": "spr_0075.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「能解决就好，我一直很担心」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0018.png",
+  "Img": "spr_0056.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "「好、好、好！这种沉重的话题就别说了！！」"
+   },
+   {
+    "character": "フジ",
+    "text": "「一个月没见了嘛，今天多喝点！！」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0018.png",
+  "Img": "spr_0071.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「诶——你喝醉了很麻烦的哦～」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0018.png",
+  "Img": "spr_0053.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "「你哪来的嘴说这话！就你最没资格说我」"
+   }
+  ]
+ }
+]
