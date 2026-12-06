@@ -1,0 +1,682 @@
+[
+ {
+  "background": "bg.png",
+  "Img": "spr_0114.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「我想到个好主意」"
+   }
+  ]
+ },
+ {
+  "background": "bg.png",
+  "Img": "spr_0072.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「啊～抱歉！我把手机落这儿了」"
+   },
+   {
+    "character": "",
+    "text": "于是我替她按下了接听键"
+   },
+   {
+    "character": "",
+    "text": "也让你女朋友听听、做个见证吧",
+    "toScenes": 1
+   }
+  ]
+ },
+ {
+  "background": "bg.png",
+  "dialogues": [],
+  "choices": [
+   {
+    "text": "接电话",
+    "nextScene": 1,
+    "top": 95
+   },
+   {
+    "text": "不接",
+    "nextScene": 2,
+    "top": 157
+   }
+  ]
+ },
+ {
+  "background": "bg.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "（接起了电话）",
+    "toScenes": 2
+   }
+  ]
+ },
+ {
+  "background": "bg.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "（没有接起电话）",
+    "toScenes": 1
+   }
+  ]
+ },
+ {
+  "background": "bg.png",
+  "Img": "spr_0074.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「……诶」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "我把放在桌上的水一饮而尽"
+   }
+  ]
+ },
+ {
+  "background": "bg.png",
+  "Img": "spr_0119.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「哀川」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「喜欢」"
+   }
+  ]
+ },
+ {
+  "background": "bg.png",
+  "Img": "spr_0083.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「……？啊，啊啊，谢谢」"
+   }
+  ]
+ },
+ {
+  "background": "bg.png",
+  "Img": "spr_0111.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「哀川你呢？喜欢我吗？」"
+   }
+  ]
+ },
+ {
+  "background": "bg.png",
+  "Img": "spr_0081.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「？？抱歉，你问这个的用意是……」"
+   }
+  ]
+ },
+ {
+  "background": "bg.png",
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「唔！」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "我把哀川推倒在了床上。"
+   },
+   {
+    "character": "",
+    "text": "就这样吻了上去。"
+   },
+   {
+    "character": "",
+    "text": "柔软而又温热。"
+   },
+   {
+    "character": "哀川",
+    "text": "「！？……？？？！！」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0033.png",
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「嗯、嗯嗯……」"
+   },
+   {
+    "character": "",
+    "text": "我强行撬开他的嘴唇，让自己的舌头和哀川的舌头缠在一起。"
+   },
+   {
+    "character": "哀川",
+    "text": "「嗯……啊……唔、啊……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0034.png",
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「唔、呜呃……」"
+   },
+   {
+    "character": "哀川",
+    "text": "「咳、咳噗……！」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0035.png",
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「翼……！？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0117.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "彼此的嘴唇都被血染得通红。"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「啊哈……吓成这样，怎么了？」"
+   },
+   {
+    "character": "哀川",
+    "text": "「为、为什么、会有血……血……血」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「我不是有病吗？事到如今不过是吐点血而已……咳……」"
+   },
+   {
+    "character": "哀川",
+    "text": "「快、快按呼叫铃……嗯」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0034.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "我再一次吻了上去。"
+   },
+   {
+    "character": "哀川",
+    "text": "「啊咳……咳……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "血止不住。"
+   },
+   {
+    "character": "",
+    "text": "但我没有停下。"
+   },
+   {
+    "character": "",
+    "text": "夹杂着吐息的喘息声在病房里回荡。"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「嗯……我一直都喜欢着哀川啊」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0037.png",
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「啊……唔……喜……欢……？」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "我从没见过哀川这样扭曲的脸。"
+   },
+   {
+    "character": "ツバサ",
+    "text": "你正乱成一团吧，真是活该。"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「现在这个处处努力拼命的哀川我也喜欢，"
+   },
+   {
+    "character": "ツバサ",
+    "text": "……咳……从前那个有点迷糊的哀川，我也很喜欢哦」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「谢谢你总是来探病……两个人独处的时间，对我来说是宝物」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "把这一切刻进这家伙的视网膜、鼓膜、海马体里"
+   },
+   {
+    "character": "ツバサ",
+    "text": "刻进「我」这个存在"
+   }
+  ]
+ },
+ {
+  "background": "bg_0036.png",
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「哈、哈啊？你这家伙……不是喜欢富士吗……唔嗯」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "捂住他的嘴，顺着他哀川的手摸下去，把祖父的遗物套进他的无名指。"
+   },
+   {
+    "character": "ツバサ",
+    "text": "回想起来，这家伙的人生和我完全相反。"
+   },
+   {
+    "character": "ツバサ",
+    "text": "家庭圆满，有朋友，做着想做的职业，还有未来"
+   },
+   {
+    "character": "ツバサ",
+    "text": "可我却没有家人，没有朋友，因为生病连正经工作都做不到"
+   },
+   {
+    "character": "ツバサ",
+    "text": "就像故意向我炫耀似的，把富足的生活摊在我眼前，"
+   },
+   {
+    "character": "ツバサ",
+    "text": "这太不公平了。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0013.png",
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「……咳……呕呃……」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「呐……求你了……咳呃……就现在……骗我也行」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「说你爱我」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "给最讨厌的你，留下一生都黏在记忆里甩不掉的地狱"
+   },
+   {
+    "character": "ツバサ",
+    "text": "想把我这场不幸当背景板，自己活得幸福？这种事我绝对不允许！！！"
+   },
+   {
+    "character": "ツバサ",
+    "text": "你也痛苦吧，一直一直痛苦到死"
+   },
+   {
+    "character": "哀川",
+    "text": "「……唔」"
+   },
+   {
+    "character": "哀川",
+    "text": "「我爱你，翼」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0001.png",
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "哈哈……"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「……我也爱你，和人」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「一辈子，都别忘记哦」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "这是咒语"
+   },
+   {
+    "character": "ツバサ",
+    "text": "给最讨厌的你，种下心理创伤。"
+   },
+   {
+    "character": "ツバサ",
+    "text": "你今后就算和重要的人在一起，也会想起戴在左手无名指上的粉钻戒指。"
+   },
+   {
+    "character": "ツバサ",
+    "text": "每次和谁接吻，都会想起我临死时的样子"
+   },
+   {
+    "character": "ツバサ",
+    "text": "吃饭的时候，每次把饮品含进嘴里，都会想起我血的味道。"
+   },
+   {
+    "character": "ツバサ",
+    "text": "这就是我能留下的抓痕——留给这个一路走来与不讲理的不幸无缘的你"
+   },
+   {
+    "character": "ツバサ",
+    "text": "就像我抱着杀害父母的犯人的创伤，活到今天一样"
+   },
+   {
+    "character": "ツバサ",
+    "text": "你也抱着我的创伤活到死吧"
+   },
+   {
+    "character": "ツバサ",
+    "text": "这是一辈子都忘不掉的诅咒。"
+   },
+   {
+    "character": "ツバサ",
+    "text": "……再见了"
+   },
+   {
+    "character": "",
+    "text": "盛夏酷暑的一天"
+   },
+   {
+    "character": "",
+    "text": "黏腻的热气在身上爬来爬去，向日葵开始垂下头的那一天"
+   },
+   {
+    "character": "",
+    "text": "进了盂兰盆假期的我，和住在老家的父母还有妹妹一起出了门。"
+   },
+   {
+    "character": "",
+    "text": "连烦人的蝉鸣，今天听着都像优美的歌声。"
+   },
+   {
+    "character": "哀川",
+    "text": "「……」"
+   },
+   {
+    "character": "哀川",
+    "text": "「好久不见」"
+   },
+   {
+    "character": "哀川",
+    "text": "「虽说如此，可一半的骨灰放在家里，所以其实每天都在一起」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0028.png",
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「到今天正好一年了。你过得还好吗？」"
+   },
+   {
+    "character": "哀川",
+    "text": "「我想好好地当面告诉你。谢谢你送我戒指，我特别开心」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0031.png",
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「我为了让你喜欢我，连外表和性格都改了……」"
+   },
+   {
+    "character": "哀川",
+    "text": "「翼还说也喜欢从前那个原原本本的我……我真的以为心脏要炸开了」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0029.png",
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「我也爱你，和人」那句话……"
+   },
+   {
+    "character": "哀川",
+    "text": "「我实在太高兴了，那天晚上根本睡不着」"
+   },
+   {
+    "character": "哀川",
+    "text": "「因为从很久很久以前，我就一直喜欢翼啊」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "Img": "spr_0069.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "???",
+    "text": "「呐哥哥——还要多久呀？？」"
+   },
+   {
+    "character": "哀川",
+    "text": "「抱歉一叶，能让我一个人待一会儿吗？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "Img": "spr_0070.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "カズハ",
+    "text": "「真是的，知道啦。我去那边跟妈妈她们一起等你」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0030.png",
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「……」"
+   },
+   {
+    "character": "哀川",
+    "text": "「翼对我根本一点兴趣都没有吧」"
+   },
+   {
+    "character": "哀川",
+    "text": "「对重要的人怕被讨厌就推得远远的，对无所谓的家伙却放在身边，随意糟蹋到底……"
+   },
+   {
+    "character": "哀川",
+    "text": "你就是这种人啊」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0031.png",
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「可是啊，没有亲人的你，不知不觉间就依赖上我了」"
+   },
+   {
+    "character": "哀川",
+    "text": "「你自己有察觉吗？」"
+   },
+   {
+    "character": "哀川",
+    "text": "「想看的小说、想吃的甜点、说话的对象，全部——全部！没有我你什么都做不成，什么也得不到！」"
+   },
+   {
+    "character": "哀川",
+    "text": "「可怜又悲惨的翼……」"
+   },
+   {
+    "character": "哀川",
+    "text": "「光是想象我离开后你哭着缠着我不放的样子，心就被填满了」"
+   },
+   {
+    "character": "哀川",
+    "text": "「你觉得我根本不可能抛弃你，一丁点都没想过」"
+   },
+   {
+    "character": "哀川",
+    "text": "「要是翼没生病，要是奶奶还活着，要是父母都健在，就不会变成这样了」"
+   },
+   {
+    "character": "哀川",
+    "text": "「可爱、可爱的，只属于我的翼……」"
+   },
+   {
+    "character": "哀川",
+    "text": "「藏着这份好意也不轻松啊？」"
+   },
+   {
+    "character": "哀川",
+    "text": "「因为一被看穿肯定会被推开，所以只能摆出冷淡的态度」"
+   },
+   {
+    "character": "哀川",
+    "text": "「可一说到外面的人，你又会不高兴地摆脸色……」"
+   },
+   {
+    "character": "哀川",
+    "text": "「咦？难道你在嫉妒？明明不喜欢我？」"
+   },
+   {
+    "character": "哀川",
+    "text": "「啊哈哈……我可是好好地独占着翼呢」"
+   },
+   {
+    "character": "哀川",
+    "text": "「谢谢你，死掉了。这样谁都没法把你抢走了。」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0029.png",
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「那是一段美妙的时光。两年里只有我们两个人的时间。」"
+   },
+   {
+    "character": "哀川",
+    "text": "「你把不会让富士看到的那一面，全都砸向了我」"
+   },
+   {
+    "character": "哀川",
+    "text": "「我为此感到优越」"
+   },
+   {
+    "character": "哀川",
+    "text": "「最后的时间，你为我而用了」"
+   },
+   {
+    "character": "哀川",
+    "text": "「翼对我怀着的每一种情绪，都让我觉得可爱」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0032.png",
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「『一辈子都别忘记』……就算你不说，我也一辈子忘不了」"
+   },
+   {
+    "character": "哀川",
+    "text": "「户籍也入了，死的时候还能进同一个墓」"
+   },
+   {
+    "character": "哀川",
+    "text": "「放心，我不会殉情的。我知道那是翼最讨厌的事」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0031.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "「啊啊，真期待在那个世界重逢的日子啊」"
+   },
+   {
+    "character": "",
+    "text": "END4「相思相愛」",
+    "ending": "b001",
+    "endingName": "END4「相思相愛」"
+   }
+  ]
+ }
+]
