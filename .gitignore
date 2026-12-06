@@ -1,0 +1,12 @@
+# 构建产物
+dist/
+build/
+.temp_*
+
+# 签名私钥（不要提交到公开仓库）
+sign/
+*.pem
+
+# 临时文件
+node_modules/
+*.log
