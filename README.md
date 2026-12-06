@@ -13,7 +13,7 @@ https://note.com/shino8504/n/n0f76f35f7a63
 
 - 目标平台：小米手环 Pro（336×480），最低支持 8 Pro
 - 引擎：Xiaomi Vela 快应用（基于 ATRI-miband 改版）
-- 剧本：由原 TyranoScript `.ks` 脚本转换，共 11 个章节文件
+- 剧本：由原 TyranoScript `.ks` 脚本转换，共 7 个主线章节（b001–b005, b010, b011）+ 4 个结局（end1–end4）
 
 ### 核心设计
 
@@ -30,14 +30,15 @@ https://note.com/shino8504/n/n0f76f35f7a63
 
 ```
 src/
-├── manifest.json        包名/版本/权限/路由
-├── app.ux               应用入口
-├── index/index.ux       主菜单、设置、实验室、关于、存档选择
-├── detail/detail.ux     游玩界面（剧情引擎）
+├── manifest.json              包名/版本/权限/路由
+├── app.ux                     应用入口
+├── pages/
+│   ├── index/index.ux         主菜单、设置、实验室、关于、存档选择
+│   └── detail/detail.ux       游玩界面（剧情引擎）
 └── common/
-    ├── b001~b011.txt    主线章节
-    ├── end1~end4.txt    四个结局
-    └── *.png            背景、立绘
+    ├── b001–b005, b010, b011  主线章节
+    ├── end1–end4              四个结局
+    └── *.png                  背景、立绘
 ```
 
 ## 构建
