@@ -1,0 +1,943 @@
+[
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0120.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "",
+    "text": "正在病房里沉浸感伤时，门外传来一阵毫无感情的敲门声。"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「请进～」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0099.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "主治医",
+    "text": "「平良先生，您好」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「你好」"
+   },
+   {
+    "character": "主治医",
+    "text": "「身体有没有什么不适」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「嗯，没什么特别的」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0100.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "主治医",
+    "text": "「这样啊，我知道了」"
+   },
+   {
+    "character": "主治医",
+    "text": "「后天就是手术了。请别忘了」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「好的」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "（怎么可能忘啊，白痴吗？）"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0102.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "主治医",
+    "text": "「详细说明明天进行。那么，告辞」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0134.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「请等一下」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「结果，关于开花病根本就没有好好说明过」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「我这两年里几乎一直住院。莫名其妙的禁止外出。强制手术。明显很不正常。」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「为什么不肯告诉我呢」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0100.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "主治医",
+    "text": "「……很抱歉，我没有什么能告诉您的。告辞。」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0118.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「可恶……这垃圾东西……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0066.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "かかりつけ医",
+    "text": "「那个……平良先生」"
+   },
+   {
+    "character": "かかりつけ医",
+    "text": "「不好意思。就一小会儿……」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0062.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "かかりつけ医",
+    "text": "「全国范围内进行开花病手术的，只有我们医院。」"
+   },
+   {
+    "character": "かかりつけ医",
+    "text": "「但是，不得不说对开花病患者的人权无视，实在是太过分了」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0134.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「您是知道的吧」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0067.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "かかりつけ医",
+    "text": "「我不知道能不能帮上忙，不过明天我会把开花病的资料交给您」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0129.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「真的吗？对我来说非常感谢……不过不动先生您没关系吗？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0062.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "かかりつけ医",
+    "text": "「我也只是这里职员的底层……能带来多少有用的信息也不好说」"
+   },
+   {
+    "character": "かかりつけ医",
+    "text": "「果然还是觉得不对劲。为什么要把信息隐瞒到这种地步……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0068.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "かかりつけ医",
+    "text": "「至少，您有知道的权利」"
+   },
+   {
+    "character": "かかりつけ医",
+    "text": "「那么，明天见」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0126.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「好的，明天见……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0122.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「不动医生……我一直以为他只会傻笑打哈哈」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「终于肯动起来了吗」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「要是早一年行动就好了啊」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0131.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「要是看样子什么都不打算做，我本来打算变成无敌的人的……"
+   },
+   {
+    "character": "ツバサ",
+    "text": "明天，看来没必要在医院里大闹一场了」"
+   },
+   {
+    "character": "",
+    "text": "这时，传来了敲门声。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0126.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「进来吧～」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0075.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「哟！翼，早上好」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0132.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「哀川……你还真是老样子，这么守规矩」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「其实你根本不用来探病的，反正也治不好」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0078.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「喂喂，带着这种心态，能治好的也治不好了啊」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0121.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「我的人生就要在20岁结束了吗。唉」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「全都是这具该死的身体的错」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「真希望有谁能跟我换一下啊」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0131.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「或者能把我的记忆整个转移到别人身体里就好了」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0079.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「嗯……要不要试试转移到机器人身上？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0120.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "这家伙是我的青梅竹马哀川。是我这个无亲无故之人的身份担保人。"
+   },
+   {
+    "character": "ツバサ",
+    "text": "所谓身份担保人，说白了就是在我死后帮忙安排葬礼之类事情的人"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0075.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「给，这是小说。我随便挑了些看着不错的」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0116.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「谢啦～！这次的是推理的吗？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0078.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「嗯……我还没读，所以不太清楚」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0110.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「要是又是什么黏黏糊糊的恋爱故事我可就不看了」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0083.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「那你先上网查了再来找我啊，难得你有手机呢」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0111.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「唔……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0080.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「啊，抱歉，我接个电话」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0120.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「嗯，」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "哀川走出了房间。"
+   },
+   {
+    "character": "哀川",
+    "text": "「啊——喂喂……一叶？」"
+   },
+   {
+    "character": "哀川",
+    "text": "「抱歉现在我在医院……」"
+   },
+   {
+    "character": "哀川",
+    "text": "「嗯……嗯……」"
+   },
+   {
+    "character": "哀川",
+    "text": "「是我不好啦，下次一定补回来……」"
+   },
+   {
+    "character": "哀川",
+    "text": "「29号晚上是吧？没问题，有空有空」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0118.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "（又跟女人打电话呢）"
+   },
+   {
+    "character": "ツバサ",
+    "text": "（烦死了～！这女的每次都挑这个时间打来。是在膈应我吗？）"
+   },
+   {
+    "character": "ツバサ",
+    "text": "（我才对哀川没兴趣呢！！）"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0075.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「抱歉，所以说啊」"
+   },
+   {
+    "character": "哀川",
+    "text": "「后天的手术，是早上8点开始没错吧？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0120.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「没错哦」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0080.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「那个，问你好几次不好意思，真的不叫富士来吗？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0135.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「不叫」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「这么凄惨的样子，我不想让富士君看到」"
+   },
+   {
+    "character": "哀川",
+    "text": "「哦～这样啊」"
+   },
+   {
+    "character": "哀川",
+    "text": "「有什么想让我买来的东西吗？」"
+   },
+   {
+    "character": "哀川",
+    "text": "「明天我给你带过来」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0118.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "（啊啊真是的，好烦啊……）"
+   },
+   {
+    "character": "ツバサ",
+    "text": "（每次每次都觉得，这家伙怎么这么冷淡？多对我有点兴趣行不行）"
+   },
+   {
+    "character": "ツバサ",
+    "text": "（青梅竹马要死了也无所谓吗？去死吧你）"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0135.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "（啊啊，不行。人家特地抽出时间来见我，我居然抱着这种感情……）"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0118.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "（可是……有时也会觉得，我是不是只是被用来享受优越感的）"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0123.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "（哀川明明什么都有……和她在一起的我，就会觉得自己很惨）"
+   },
+   {
+    "character": "ツバサ",
+    "text": "（一开始想，厌恶感就越来越重……明明知道这只是对得天独厚之人的嫉妒……）"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0083.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「喂翼，你在听吗？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0120.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「啊？是说明天想让我买什么来着」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「那就，安全套吧」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0073.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「哈？突然说什么恶心话……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0131.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「有什么关系嘛！用它吹成气球从窗户放出去啊」"
+   },
+   {
+    "character": "哀川",
+    "text": "「那就直接用气球不就行了……你到底吃什么长大的才能想出这种主意？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0135.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「可能是开花病把脑子弄坏了吧～感觉今晚就要发芽了的气氛」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0087.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「别什么事都往病上推啊」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0118.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "（真是的，你就不能稍微露出点担心的表情，或者愧疚的表情吗）"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0111.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "（时间明明只到后天早上，我消失了你就不难过吗？哀川……）"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0075.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「那我先去上班了」"
+   },
+   {
+    "character": "哀川",
+    "text": "「明天见啊翼，有想要的东西就联系我」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0126.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「好～那明天见」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0123.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「哈啊啊！那家伙真是气死我了！！装什么一本正经的样子！」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「明天干脆拒绝探视算了！？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0135.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「呼——先冷静一下。总之先看书吧，看书」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「哀川带来了三本，选哪本好呢」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0135.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [],
+  "choices": [
+   {
+    "text": "《在想你的向日葵季节》",
+    "nextScene": 1,
+    "top": 95
+   },
+   {
+    "text": "《黄昏的藤之骨》",
+    "nextScene": 3,
+    "top": 157
+   },
+   {
+    "text": "《绣球花不开的梅雨季》",
+    "nextScene": 5,
+    "top": 219
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0111.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「呃……标题全都是浓浓的恋爱风」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「简介是……唔——」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0120.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「这种标题居然是硬核推理？？真的假的……好像很有意思」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0116.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「这位作家的小说超喜欢的～」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「哀川这次品味还不错嘛」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0126.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "我躺到床上，开始哗啦哗啦地翻起书页。"
+   },
+   {
+    "character": "ツバサ",
+    "text": "漫长的住院生活里，我一直在看书，所以阅读速度也快了不少。"
+   },
+   {
+    "character": "ツバサ",
+    "text": "去想手术的事只会让自己忧郁。"
+   },
+   {
+    "character": "ツバサ",
+    "text": "直到太阳落山，我一直埋头追逐着文字。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0120.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「安娜贝尔……？没听过的植物啊」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「哦——原来如此，长得有点像绣球花啊」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「从简介来看像是推理，那就读读看吧」"
+   }
+  ]
+ }
+]
