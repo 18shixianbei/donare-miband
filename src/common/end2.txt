@@ -1,0 +1,620 @@
+[
+ {
+  "background": "bg_0023.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "好可爱"
+   },
+   {
+    "character": "",
+    "text": "好可爱"
+   },
+   {
+    "character": "",
+    "text": "好可爱好可爱好可爱好可爱好可爱好可爱好可爱"
+   },
+   {
+    "character": "",
+    "text": "视线完全移不开。"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「多么……多么美丽啊」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「见过你的人一定都会这么说」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「我也能成为像你那样，烙印在人们记忆里挥之不去的存在吗……？」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「不，一定是染上开花病这件事，就是命运的路标……」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「我一定是为了让这朵花绽放才出生的」"
+   },
+   {
+    "character": "",
+    "text": "我至今为止到底在犹豫什么呢。"
+   },
+   {
+    "character": "",
+    "text": "天涯孤独，自身也被病魔侵蚀、无可救药的人！！"
+   },
+   {
+    "character": "",
+    "text": "那样的我唯一能证明自身存在的方法！！"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "我从窗户溜出了病房。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0080.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「翼——快起床啦——」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0083.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「听说你平时都六点起，今天倒是晚啊」"
+   },
+   {
+    "character": "哀川",
+    "text": "「……」"
+   },
+   {
+    "character": "哀川",
+    "text": "「安静得有点不对劲啊……」"
+   },
+   {
+    "character": "哀川",
+    "text": "「我进来了」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0083.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "",
+    "text": "打开门后，里面没有翼的身影。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0077.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「那家伙跑哪去了？」"
+   },
+   {
+    "character": "哀川",
+    "text": "「听说房间是出不去的啊」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0081.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「嗯」"
+   },
+   {
+    "character": "",
+    "text": "不知为何开着的电视，把我的视线钉在了上面。"
+   },
+   {
+    "character": "",
+    "text": "道路、人群、无数盛开的花"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0082.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「哈……」"
+   },
+   {
+    "character": "哀川",
+    "text": "「……喂，真的假的……啊」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0062.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "静森",
+    "text": "「喂，不动！那是什么？到底怎么回事」"
+   },
+   {
+    "character": "不動",
+    "text": "「我、我也完全搞不懂……」"
+   },
+   {
+    "character": "不動",
+    "text": "「为什么翼先生会在那种地方！？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0095.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "静森",
+    "text": "「装什么蒜！全都是你干的吧？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0094.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "静森",
+    "text": "「昨天为了让平良翼出不了医院，警卫员应该守着才对！可她为什么会在十字路口？」"
+   },
+   {
+    "character": "静森",
+    "text": "「传达这件事是你的职责吧？！」"
+   },
+   {
+    "character": "不動",
+    "text": "「你去问警卫员啊！我明明好好下过指示了！！」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0095.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "静森",
+    "text": "「那个文件怎么了？你以为我不会发现吗？」"
+   },
+   {
+    "character": "静森",
+    "text": "「昨晚我想确认资料，结果关于开花病的文件不见了」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0094.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "静森",
+    "text": "「能带出去的只有你和我！！」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0068.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "不動",
+    "text": "「那又怎么样！？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0095.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "静森",
+    "text": "「你诱导她看了那张照片吧？！」"
+   },
+   {
+    "character": "不動",
+    "text": "「文件确实是我交给她的」"
+   },
+   {
+    "character": "不動",
+    "text": "「被这样严重侵犯人权的对待，想为她做点什么才是人之常情吧？」"
+   },
+   {
+    "character": "不動",
+    "text": "「我只是向她提供了情报而已」"
+   },
+   {
+    "character": "静森",
+    "text": "「开什么玩笑！！！你以为开花病患者为什么要和普通患者隔离！」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0096.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "静森",
+    "text": "「开花病……花朵冲破头骨绽放，致人死亡」"
+   },
+   {
+    "character": "静森",
+    "text": "「而且，会让看到那副模样的人陷入疯狂」"
+   },
+   {
+    "character": "静森",
+    "text": "「自杀、精神疾病、脱离常轨的行为……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0094.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "静森",
+    "text": "「阻止那种病引发的二次灾害，就是我们的职责！不管用什么手段！」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0067.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "不動",
+    "text": "「……唔」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0096.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "静森",
+    "text": "「少在那儿找借口……了解这种病的你，不可能预料不到那份危险！！」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0094.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "静森",
+    "text": "「不动，对你的处置等一切结束后再……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0066.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "不動",
+    "text": "「开花病，听说它的催眠效果极为强大呢」"
+   },
+   {
+    "character": "不動",
+    "text": "「盯着看一会儿，就会因那过分的美而失去理智……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0059.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "不動",
+    "text": "「罚板莎拉在自家公寓断气时，赶到的警察和特殊清扫员当场流着泪双手合十，"
+   },
+   {
+    "character": "不動",
+    "text": "然后用带来的手枪全员自杀了……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0060.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "不動",
+    "text": "「把罚板莎拉的照片给第二个患者看，结果肿瘤冲破头骨差点发芽……就按现场的判断把人杀了……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0098.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "静森",
+    "text": "「为什么你会知道这件事……！？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0061.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "不動",
+    "text": "「看起来像是会诱导目睹者发狂的一种传染病」"
+   },
+   {
+    "character": "不動",
+    "text": "「所以罹患开花病的人必须处理掉。当然，这种事要是让家属和世人知道了可就麻烦了。」"
+   },
+   {
+    "character": "不動",
+    "text": "「所以就把手术当成失败，一直偷偷处理掉，对吧」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0096.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "静森",
+    "text": "「闭嘴……！」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0060.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "不動",
+    "text": "「明明是医生，却要为了杀人而握手术刀……简直像是为了给杀人找正当理由才当的医生呢」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0097.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "静森",
+    "text": "「吵死了！！！！」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0064.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "不動",
+    "text": "「就让自己轻松点吧，静森先生你也一定很痛苦。」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0063.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "不動",
+    "text": "「至今的手术，负责的全都是你」"
+   },
+   {
+    "character": "不動",
+    "text": "「被上面强压全部责任，也不用再做那种背叛患者期待的事了」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0098.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "静森",
+    "text": "「你的目的是什么！？为了我？还是为了那幼稚的正义感！？」"
+   },
+   {
+    "character": "静森",
+    "text": "「啊啊，这种时候哪边都一样，改变不了你是个渣滓的事实」"
+   },
+   {
+    "character": "静森",
+    "text": "「就算我做的事很烂，这也是必要的角色！」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0097.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "静森",
+    "text": "「这不是能用你个人感情随便左右的案子！」"
+   },
+   {
+    "character": "静森",
+    "text": "「我现在就去警察本部说明花的驱除方法」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0059.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "不動",
+    "text": "「老师，来，好好看看」"
+   },
+   {
+    "character": "不動",
+    "text": "「翼先生，不觉得非常美吗？」"
+   },
+   {
+    "character": "静森",
+    "text": "「唔……！」"
+   },
+   {
+    "character": "静森",
+    "text": "「你这……难、难道……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0060.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "不動",
+    "text": "「说要传达驱除方法？啊哈，我不会让你这么做的」"
+   },
+   {
+    "character": "不動",
+    "text": "「接下来会有更美妙的事哦」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0065.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "不動",
+    "text": "「啊啊，竟然能得到亲眼看真物的机会」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "dialogues": [
+   {
+    "character": "不動",
+    "text": "「我真是何等幸运啊♪」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0022.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "据说那个十字路口一天约有五十万人往来。"
+   },
+   {
+    "character": "",
+    "text": "映入众多人眼中的她，通过媒体和 SNS 扩散开来，让许多人知道了她的存在。"
+   },
+   {
+    "character": "",
+    "text": "看过她一眼的人，都因那份美而跪了下来，一夜之间她成了所有人深爱不已的信仰对象。"
+   },
+   {
+    "character": "",
+    "text": "在这么显眼的地方绽放了，已经无法挽回。"
+   },
+   {
+    "character": "",
+    "text": "她成了永远烙在众人记忆里挥之不去的现人神。"
+   },
+   {
+    "character": "",
+    "text": "END2「蛊惑的现人神」",
+    "ending": "b001",
+    "endingName": "END2「蛊惑的现人神」"
+   }
+  ]
+ }
+]
