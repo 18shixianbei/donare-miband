@@ -1,0 +1,425 @@
+[
+ {
+  "background": "bg_0040.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "在这里可以阅读正篇的补充剧本。"
+   },
+   {
+    "character": "",
+    "text": "强烈建议在回收所有结局之后再阅读。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0040.png",
+  "dialogues": [],
+  "choices": [
+   {
+    "text": "登場人物",
+    "nextScene": 1,
+    "top": 95
+   },
+   {
+    "text": "附赠小故事",
+    "nextScene": 2,
+    "top": 157
+   }
+  ]
+ },
+ {
+  "background": "bg_0040.png",
+  "dialogues": [],
+  "choices": [
+   {
+    "text": "幼儿园的时候",
+    "nextScene": 1,
+    "top": 95
+   },
+   {
+    "text": "堇的故事",
+    "nextScene": 8,
+    "top": 157
+   },
+   {
+    "text": "查看",
+    "nextScene": 12,
+    "top": 343
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "我想小时候的我，比大家稍微发育迟缓一些吧。"
+   },
+   {
+    "character": "",
+    "text": "4岁那年，我和老师处不来，也没能很好地融入园里的小朋友们。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0138.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "那天午休"
+   },
+   {
+    "character": "",
+    "text": "被说了在吃完午饭之前不许离开座位。"
+   },
+   {
+    "character": "",
+    "text": "外面大家玩得很开心。"
+   },
+   {
+    "character": "",
+    "text": "觉得老师很烦的我，趁隙躲到了园庭后面没人用的小屋里。"
+   },
+   {
+    "character": "",
+    "text": "「呜……」"
+   },
+   {
+    "character": "",
+    "text": "逃跑的时候摔倒了，把膝盖擦破了。"
+   },
+   {
+    "character": "",
+    "text": "想洗伤口，可既不想见老师也不想见其他小朋友。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0009.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "远处传来「大家，知道和人去哪里了吗？」的声音。"
+   },
+   {
+    "character": "",
+    "text": "我按着阵阵发疼的膝盖，屏住呼吸一动不动。"
+   },
+   {
+    "character": "",
+    "text": "……"
+   },
+   {
+    "character": "",
+    "text": "传来有人跑过来的声音。"
+   },
+   {
+    "character": "",
+    "text": "躲到更里面去吧。"
+   },
+   {
+    "character": "???",
+    "text": "「哈……哈……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0008.png",
+  "dialogues": [
+   {
+    "character": "???",
+    "text": "「啊」"
+   },
+   {
+    "character": "",
+    "text": "和气喘吁吁的女孩子对上了视线。"
+   },
+   {
+    "character": "???",
+    "text": "「抱歉，我在玩捉迷藏」"
+   },
+   {
+    "character": "",
+    "text": "至少，她看起来不是来找我的。"
+   },
+   {
+    "character": "???",
+    "text": "「可以一起躲吗？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0138.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "不等我回答，她就钻到了我旁边。"
+   },
+   {
+    "character": "",
+    "text": "蓬松柔软的头发拂过脸颊。"
+   },
+   {
+    "character": "",
+    "text": "奇怪的是并不觉得讨厌。"
+   },
+   {
+    "character": "???",
+    "text": "「咦，和人受伤了？」"
+   },
+   {
+    "character": "???",
+    "text": "「放着不管会进细菌的哦」"
+   },
+   {
+    "character": "",
+    "text": "「……嗯」"
+   },
+   {
+    "character": "???",
+    "text": "「啊，翼有创可贴哦」"
+   },
+   {
+    "character": "???",
+    "text": "「来，把膝盖伸过来，我给你贴上」"
+   },
+   {
+    "character": "",
+    "text": "女孩子从小挎包里拿出创可贴，贴在了我的膝盖上。"
+   },
+   {
+    "character": "",
+    "text": "比蓝色更深的，靛蓝色的创可贴。"
+   },
+   {
+    "character": "",
+    "text": "柔软的头发轻轻碰到膝盖。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0011.png",
+  "dialogues": [
+   {
+    "character": "???",
+    "text": "「这样就OK啦！」"
+   },
+   {
+    "character": "",
+    "text": "「……谢谢」"
+   },
+   {
+    "character": "???",
+    "text": "「这个，是翼最喜欢的创可贴哦」"
+   },
+   {
+    "character": "???",
+    "text": "「很可爱吧？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0138.png",
+  "dialogues": [
+   {
+    "character": "???",
+    "text": "「所以要好好珍惜哦」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "父亲、母亲、哥哥，还有我。"
+   },
+   {
+    "character": "",
+    "text": "我想，我们曾是感情很好的一家人。"
+   },
+   {
+    "character": "",
+    "text": "……直到母亲住进精神病栋为止。"
+   },
+   {
+    "character": "",
+    "text": "我11岁、哥哥15岁的时候……"
+   },
+   {
+    "character": "スミレ",
+    "text": "「今天补习也好累啊～我努力了我努力了！」"
+   },
+   {
+    "character": "スミレ",
+    "text": "「啊，哥哥说过冰箱里有好吃的冰淇淋来着」"
+   },
+   {
+    "character": "スミレ",
+    "text": "「嘿嘿～好期待！」"
+   },
+   {
+    "character": "スミレ",
+    "text": "「爸爸、哥哥，我回来了～」"
+   },
+   {
+    "character": "スミレ",
+    "text": "「……」"
+   },
+   {
+    "character": "スミレ",
+    "text": "「咦？平时都会说欢迎回来的」"
+   },
+   {
+    "character": "スミレ",
+    "text": "我把东西丢进自己房间，走向了客厅。"
+   },
+   {
+    "character": "スミレ",
+    "text": "……有一股异样的、异样的气氛。"
+   },
+   {
+    "character": "スミレ",
+    "text": "（呻吟声……？）"
+   },
+   {
+    "character": "兄",
+    "text": "「混蛋，滚开啊！！！！放开我，垃圾！！！！这个混账老爸！！！」"
+   },
+   {
+    "character": "兄",
+    "text": "「啊啊啊！！！好痛！！好痛！！！」"
+   },
+   {
+    "character": "父",
+    "text": "「我的儿子真是吵啊。你母亲可安静多了」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0010.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "什么，什么，发生什么了？"
+   },
+   {
+    "character": "",
+    "text": "父亲压在趴着的哥哥身上，把烟头按在他背上。"
+   },
+   {
+    "character": "スミレ",
+    "text": "「啊……啊……」"
+   },
+   {
+    "character": "父",
+    "text": "「啊，堇回来了吗。欢迎回来」"
+   },
+   {
+    "character": "兄",
+    "text": "「！？」"
+   },
+   {
+    "character": "父",
+    "text": "「儿子啊，都怪你回来得太晚，结果被那孩子看见了不是吗」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0003.png",
+  "dialogues": [
+   {
+    "character": "兄",
+    "text": "「啊，堇……快……逃回房间……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "dialogues": [
+   {
+    "character": "兄",
+    "text": "「啊啊啊啊啊啊啊啊！！！！！！！！」"
+   },
+   {
+    "character": "父",
+    "text": "「儿子啊，现在是和父亲相处的时间吧？安静点」"
+   },
+   {
+    "character": "兄",
+    "text": "「呜……」"
+   },
+   {
+    "character": "スミレ",
+    "text": "父亲把按在哥哥背上的烟，放进了旁边的罐子里"
+   },
+   {
+    "character": "父",
+    "text": "「堇回房间去。这对你还太早了」"
+   },
+   {
+    "character": "スミレ",
+    "text": "「咿……」"
+   },
+   {
+    "character": "",
+    "text": "怎么回事？我不懂。我不懂啊。"
+   },
+   {
+    "character": "",
+    "text": "因为我回来太晚所以被看到了？"
+   },
+   {
+    "character": "",
+    "text": "那么只是我不知道而已，其实一直都在欺负哥哥吗？"
+   },
+   {
+    "character": "",
+    "text": "到底从什么时候开始？"
+   },
+   {
+    "character": "",
+    "text": "为什么，为什么会变成这样。"
+   },
+   {
+    "character": "",
+    "text": "父亲也脑子不正常了"
+   },
+   {
+    "character": "",
+    "text": "而且那么开朗爱说话的哥哥，竟然那样……那样"
+   },
+   {
+    "character": "",
+    "text": "怎么办怎么办。必须救哥哥……"
+   },
+   {
+    "character": "",
+    "text": "该怎么做……",
+    "toScenes": 1
+   }
+  ]
+ },
+ {
+  "background": "bg_0040.png",
+  "dialogues": [],
+  "choices": [
+   {
+    "text": "登場人物",
+    "nextScene": 1,
+    "top": 95
+   }
+  ]
+ },
+ {
+  "background": "bg_0040.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "（回到标题）",
+    "ending": "b001"
+   }
+  ]
+ }
+]
