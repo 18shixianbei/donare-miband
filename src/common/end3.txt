@@ -1,0 +1,894 @@
+[
+ {
+  "background": "bg.png",
+  "Img": "spr_0111.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「虽说被禁止外出，反正明天就要死了……」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「最后总想自由地过」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「……走吧」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "Img": "spr_0051.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "「嗯？这个点会是谁啊」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0016.png",
+  "Img": "spr_0125.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「晚、晚上好」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0016.png",
+  "Img": "spr_0050.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "「啊，诶？翼酱？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0016.png",
+  "Img": "spr_0115.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「富士君，好久不见！对不起！突然就跑来了」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0016.png",
+  "Img": "spr_0042.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "「不不，完全没事！好久没见了～你还好吗？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0016.png",
+  "Img": "spr_0119.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「现在有点时间吗？我有话想说」"
+   },
+   {
+    "character": "フジ",
+    "text": "「嗯，可以啊」"
+   },
+   {
+    "character": "フジ",
+    "text": "「堇～！我出去一下！」"
+   },
+   {
+    "character": "???",
+    "text": "「好～！外面黑，小心点～！」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0020.png",
+  "Img": "spr_0119.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "「刚买完东西回来？东西拿得也太多了吧」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「刚去超市买了点东西」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0020.png",
+  "Img": "spr_0055.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "「平底锅、汤勺、滤篓……一整套都齐了呀」"
+   },
+   {
+    "character": "フジ",
+    "text": "「厨具全都坏了吗？？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0020.png",
+  "Img": "spr_0111.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「前几天厨房被烧成一片焦土了～所以就把厨具重新买一套……」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "（完全是骗人的）"
+   },
+   {
+    "character": "フジ",
+    "text": "「诶……？真的要多小心啊」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0020.png",
+  "Img": "spr_0042.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "「那，你想说的是什么？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0020.png",
+  "Img": "spr_0114.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「富士君，我喜欢你」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「和我交往吧」"
+   },
+   {
+    "character": "フジ",
+    "text": "「……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0020.png",
+  "Img": "spr_0055.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "「……诶？」"
+   },
+   {
+    "character": "フジ",
+    "text": "「啊……等一下，太突然了把我吓到了……」"
+   },
+   {
+    "character": "フジ",
+    "text": "「……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0020.png",
+  "Img": "spr_0058.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "「我、我……那个……一直把翼酱当朋友……」"
+   },
+   {
+    "character": "フジ",
+    "text": "「所以那个……没法用那种眼光来看你……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0020.png",
+  "Img": "spr_0119.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「……」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "果然如此。这个人……正是我的理想。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0020.png",
+  "Img": "spr_0113.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「嗯，我就知道。我就觉得富士君会这么说」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「哎呀～就想着反正没戏，说不定有一线机会嘛～！」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0020.png",
+  "Img": "spr_0055.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "「什、什么啊，你这态度……我可是认真回答的……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0020.png",
+  "Img": "spr_0042.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "「嘛、嘛……要跟以前一样可能有点那个，不过下次再和哀川三个人一起吃饭吧」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0020.png",
+  "Img": "spr_0114.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「以后的事不用想了，因为没有必要」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0020.png",
+  "Img": "spr_0052.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "「？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0020.png",
+  "Img": "spr_0122.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「其实有件事我一直瞒着富士君」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0020.png",
+  "Img": "spr_0132.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「我啊，只剩一个月能活了」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0020.png",
+  "Img": "spr_0055.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "「哈？」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「两年前得了一种还没找到治疗方法的病，明天手术失败的话就会死」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0020.png",
+  "Img": "spr_0048.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "「又、又来了，这种玩笑……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0020.png",
+  "Img": "spr_0119.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「不是玩笑哦」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「所以我才来见你的」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0020.png",
+  "Img": "spr_0054.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "「……真的假的？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0020.png",
+  "Img": "spr_0109.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「我已经一个亲人都没有了。高中毕业，正想着要好好工作的时候却病倒了……"
+   },
+   {
+    "character": "ツバサ",
+    "text": "真是莫名其妙呢」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0020.png",
+  "Img": "spr_0108.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「每次想站起来，重要的人就会消失，连大家理所当然能站的起跑线都站不上」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「我的人生到底算什么呢」"
+   },
+   {
+    "character": "フジ",
+    "text": "「为、为什么这么重要的事，之前都不告诉我？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0020.png",
+  "Img": "spr_0112.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「因为不想让喜欢的人看到我落魄的样子嘛」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0020.png",
+  "Img": "spr_0041.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "「……唔」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0020.png",
+  "Img": "spr_0131.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「可是，最后还是贪心了」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「本来想着你要是答应，我就好好接受明天的手术……啊哈哈」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「这样一来，就算手术成功，我也已经什么都不剩了呀」"
+   },
+   {
+    "character": "",
+    "text": "我从超市的袋子里拿出了菜刀。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0020.png",
+  "Img": "spr_0057.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "「等、等等等！！等一下……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0027.png",
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「最喜欢你了，富士君。别忘了我的事哦」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0020.png",
+  "Img": "spr_0047.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "「呜啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊！」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0020.png",
+  "Img": "spr_0045.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "「呕……咳咳……呜呕……呕呃呃呃……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0020.png",
+  "Img": "spr_0043.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "「哈……哈……唔……呜呜」"
+   },
+   {
+    "character": "フジ",
+    "text": "从腹底翻涌上来的酸臭液体，不受意志控制地从嘴里流出来。"
+   },
+   {
+    "character": "フジ",
+    "text": "想调整呼吸，恶心感却又涌上来，温热的块状物从舌头上滴滴答答地掉下来。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0020.png",
+  "Img": "spr_0044.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "「呕……呕呃呃呃……呼……唔……呕……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0020.png",
+  "Img": "spr_0045.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "「哀、哀川……救……救救我……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "用痉挛的手拨出电话……"
+   },
+   {
+    "character": "フジ",
+    "text": "求你……接吧……哀川……救救我……"
+   }
+  ]
+ },
+ {
+  "background": "bg_0026.png",
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "啊哈……隐约能听到声音。"
+   },
+   {
+    "character": "ツバサ",
+    "text": "富士君好可怜……被逼着在眼前看这种场面"
+   },
+   {
+    "character": "ツバサ",
+    "text": "其实来这里的时点，我就压根没打算接受手术……"
+   },
+   {
+    "character": "ツバサ",
+    "text": "他一定会把我说的每句话都当真放在心上吧……真可爱"
+   },
+   {
+    "character": "ツバサ",
+    "text": "虽然不希望他把好意倾向我，却希望我成为他一生的创伤……很矛盾吧？"
+   },
+   {
+    "character": "ツバサ",
+    "text": "哈哈……能把喜欢的人的心搅得一团糟……我现在，幸福到极点……♡"
+   },
+   {
+    "character": "ツバサ",
+    "text": "……"
+   }
+  ]
+ },
+ {
+  "background": "bg_0016.png",
+  "Img": "spr_0080.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "？？？",
+    "text": "「好——」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0016.png",
+  "Img": "spr_0107.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "？？？",
+    "text": "「啊，和人君」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0016.png",
+  "Img": "spr_0075.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「早上好堇酱，抱歉一大早过来」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0016.png",
+  "Img": "spr_0105.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "???",
+    "text": "「不、不会不会！！完全没事！」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0016.png",
+  "Img": "spr_0083.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「富士情况怎么样？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0016.png",
+  "Img": "spr_0106.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "???",
+    "text": "「从那以后一直在说梦话」"
+   },
+   {
+    "character": "???",
+    "text": "「工作也去不了……饭也三天没吃了……」"
+   },
+   {
+    "character": "???",
+    "text": "「从没见过哥哥那么虚弱的样子……怎么办啊」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0016.png",
+  "Img": "spr_0081.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「……」"
+   },
+   {
+    "character": "哀川",
+    "text": "「我去看看他的情况」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "Img": "spr_0080.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「富士？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "Img": "spr_0043.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "「哈……呼……哈……」"
+   },
+   {
+    "character": "フジ",
+    "text": "「哈……呼……哈……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "Img": "spr_0081.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「冷静，没事的，深呼吸……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "Img": "spr_0045.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "「哈……呼——……呼……」"
+   },
+   {
+    "character": "哀川",
+    "text": "「对对，很好」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "Img": "spr_0083.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「能吃点什么吗？我买了果冻和酸奶之类的」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "Img": "spr_0041.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "「嗯……」"
+   },
+   {
+    "character": "哀川",
+    "text": "看着像是不行的样子，但总得往胃里放一点"
+   },
+   {
+    "character": "哀川",
+    "text": "用勺子一点一点，送到富士嘴边"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "Img": "spr_0054.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "「啊……是、是我……的错……」"
+   },
+   {
+    "character": "フジ",
+    "text": "「对、不、起……真的……"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "Img": "spr_0046.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "呕呃呃……」"
+   },
+   {
+    "character": "",
+    "text": "富士把内容物全都吐进了准备好的塑料袋里"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "Img": "spr_0084.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "（啊啊，又吐出来了……）"
+   }
+  ]
+ },
+ {
+  "background": "bg_0025.png",
+  "dialogues": [
+   {
+    "character": "フジ",
+    "text": "「呕呃……对、不起……我又……」"
+   },
+   {
+    "character": "哀川",
+    "text": "「没事，没事，富士没有错」"
+   },
+   {
+    "character": "哀川",
+    "text": "「我是站在你这边的……」"
+   },
+   {
+    "character": "フジ",
+    "text": "「……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0024.png",
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "（对，没把翼病情告诉我，我也有错）"
+   },
+   {
+    "character": "哀川",
+    "text": "（要是早点说了，就不会变成这样了……）"
+   },
+   {
+    "character": "",
+    "text": "只有我，只有我们才了解翼。"
+   },
+   {
+    "character": "",
+    "text": "所以只能像这样彼此依靠，互相安慰"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "房间里渐渐充满了酸臭的气味。"
+   },
+   {
+    "character": "",
+    "text": "从本该空无一物的胃里流出来的呕吐物，我只能看着。"
+   },
+   {
+    "character": "",
+    "text": "END3「一生的回忆」",
+    "ending": "b001",
+    "endingName": "END3「一生的回忆」"
+   }
+  ]
+ }
+]
