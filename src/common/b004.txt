@@ -1,0 +1,296 @@
+[
+ {
+  "background": "bg_0039.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "早上起来，去学校，然后回家"
+   },
+   {
+    "character": "",
+    "text": "然后吃饭、洗澡、睡觉"
+   },
+   {
+    "character": "",
+    "text": "那样几年前的理所当然的日常，如今再怎么伸手也够不到了"
+   },
+   {
+    "character": "",
+    "text": "今天是最后了"
+   },
+   {
+    "character": "",
+    "text": "「……」"
+   },
+   {
+    "character": "",
+    "text": "「因为已经没有未来了，所以只能像这样怀念过去，除此之外什么都做不了」"
+   },
+   {
+    "character": "",
+    "text": "「连这个今天也要结束了」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "dialogues": [],
+  "choices": [
+   {
+    "text": "手术同意书",
+    "nextScene": 7,
+    "top": 95
+   },
+   {
+    "text": "衣柜",
+    "nextScene": 8,
+    "top": 157
+   },
+   {
+    "text": "手机",
+    "nextScene": 3,
+    "top": 219
+   },
+   {
+    "text": "窗边",
+    "nextScene": 4,
+    "top": 281
+   },
+   {
+    "text": "药",
+    "nextScene": 1,
+    "top": 343
+   },
+   {
+    "text": "停止探索",
+    "nextScene": 9,
+    "top": 405
+   }
+  ]
+ },
+ {
+  "background": "bg.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "从特殊渠道弄到的药。"
+   },
+   {
+    "character": "",
+    "text": "喝下去食道就会被划伤，然后开始出血。"
+   },
+   {
+    "character": "",
+    "text": "血积在肺里，最后窒息而死。"
+   },
+   {
+    "character": "",
+    "text": "「……」"
+   },
+   {
+    "character": "",
+    "text": "「早知道就该换个能死得稍微体面点的药了」"
+   },
+   {
+    "character": "",
+    "text": "「反正只是买来放着，毫无意义的自杀我是绝对不会干的」",
+    "toScenes": -1
+   }
+  ]
+ },
+ {
+  "background": "bg.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "里面深处放着小时候的相册。"
+   },
+   {
+    "character": "",
+    "text": "「哇～好怀念啊——」"
+   },
+   {
+    "character": "",
+    "text": "「那时候的哀川超可爱的嘛」"
+   },
+   {
+    "character": "",
+    "text": "「和哀川从幼儿园就认识了，小学四年级时因为他父母工作搬走了来着」"
+   },
+   {
+    "character": "",
+    "text": "「高中时又搬回这边来了……」"
+   },
+   {
+    "character": "",
+    "text": "「……不过一开始，样子变化太大完全没认出来。到底发生了什么……」"
+   },
+   {
+    "character": "",
+    "text": "「嘛，反正也无所谓」",
+    "toScenes": -2
+   }
+  ]
+ },
+ {
+  "background": "bg.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "是关于器官移植的小说。"
+   },
+   {
+    "character": "",
+    "text": "上面详细写着记忆转移和性格变化。"
+   },
+   {
+    "character": "",
+    "text": "「器官移植分为提供方的捐献者和接受方的受赠者。」"
+   },
+   {
+    "character": "",
+    "text": "「九成的受赠者会继承捐献者的一部分记忆。原理至今不明」"
+   },
+   {
+    "character": "",
+    "text": "「兴趣爱好也大多会受到捐献者影响。尤其是接受心脏移植的受赠者特别明显。」"
+   },
+   {
+    "character": "",
+    "text": "「哦——」"
+   },
+   {
+    "character": "",
+    "text": "「如果这是真的，说不定能占用别人的身体呢？」"
+   },
+   {
+    "character": "",
+    "text": "「不错呢，嗯呵呵～」"
+   },
+   {
+    "character": "",
+    "text": "「那样就能用新的身体重新活一次」",
+    "toScenes": -3
+   }
+  ]
+ },
+ {
+  "background": "bg.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "我靠在窗边，从透明文件夹里取出一张照片。"
+   },
+   {
+    "character": "",
+    "text": "「合照只有这一张……对我来说是宝物」"
+   },
+   {
+    "character": "",
+    "text": "「好帅啊」"
+   },
+   {
+    "character": "",
+    "text": "「根本不把我放在眼里，就是这点好啊。话虽这么说，要是有女朋友还是会失落」"
+   },
+   {
+    "character": "",
+    "text": "「那种隐约看着就没什么福气的氛围我也超喜欢。……好想见他啊」",
+    "toScenes": -4
+   }
+  ]
+ },
+ {
+  "background": "bg.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "有父亲、母亲和我的照片。是七五三时的。"
+   },
+   {
+    "character": "",
+    "text": "「杀了爸爸妈妈的凶手，我真想亲手把他撕碎……」"
+   },
+   {
+    "character": "",
+    "text": "「逃跑时死于交通事故……也太便宜他了」"
+   },
+   {
+    "character": "",
+    "text": "「那之后，一看到菜刀全身就抖个不停……连喜欢的做饭也做不好了……可恶……」",
+    "toScenes": -5
+   }
+  ]
+ },
+ {
+  "background": "bg.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "有奶奶的照片。"
+   },
+   {
+    "character": "",
+    "text": "「初二的时候开始住到这边来了呢」"
+   },
+   {
+    "character": "",
+    "text": "「奶奶开便当店，富士君是常客，所以不上学的我也能和外界有了接触」"
+   },
+   {
+    "character": "",
+    "text": "「明明什么事故什么病都没有……别突然就消失啊奶奶」",
+    "toScenes": -6
+   }
+  ]
+ },
+ {
+  "background": "bg.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "里面放着手术同意书。"
+   },
+   {
+    "character": "",
+    "text": "「这能叫同意书吗。根本是半强迫让人签的。让人做从来没成功过的手术，你脑子正常吗？？？」",
+    "toScenes": -7
+   }
+  ]
+ },
+ {
+  "background": "bg.png",
+  "dialogues": [],
+  "choices": [
+   {
+    "text": "第一层",
+    "nextScene": -2,
+    "top": 95
+   },
+   {
+    "text": "第二层",
+    "nextScene": -3,
+    "top": 157
+   },
+   {
+    "text": "第三层",
+    "nextScene": -6,
+    "top": 219
+   },
+   {
+    "text": "算了",
+    "nextScene": -8,
+    "top": 281
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "我停止了探索。"
+   }
+  ]
+ }
+]
