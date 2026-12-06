@@ -1,0 +1,3624 @@
+[
+ {
+  "background": "bg.png",
+  "Img": "spr_0126.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「这样就好，这样就好」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「虽然只有一线希望……但值得一赌」"
+   }
+  ]
+ },
+ {
+  "background": "bg.png",
+  "Img": "spr_0111.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「而且……这个选择，在哀川和那些医生眼里也是好印象」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「能以献身而美丽的患者身份躺上病床」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「反正过了五年、十年就会忘了吧」"
+   }
+  ]
+ },
+ {
+  "background": "bg.png",
+  "Img": "spr_0135.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「……睡吧」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0122.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「唔、唔嗯……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0132.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "",
+    "text": "传来敲门的声音。"
+   },
+   {
+    "character": "",
+    "text": "是哀川啊……"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「进来吧」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0075.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「翼，早上好，昨天睡得还好吗？」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「啊，睡得挺好……应该是吧」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0135.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「还有，昨天对不起。说了那么过分的话」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「当时有点不太冷静」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0083.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「……」"
+   },
+   {
+    "character": "哀川",
+    "text": "「我也对不起。没好好考虑翼的处境就冲你发火了」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0120.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「嘛，这段麻烦的关系今天也到头了。一直以来谢谢你」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0078.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「没事没事，会成功的啦……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0124.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「你还真是不负责任啊」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0085.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「这种时候，总不能说『说不定会失败～』吧」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0113.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「那倒也是。那就是说，感觉跟固定台词差不多咯」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0086.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「不，抱歉。说真的，都不知道该跟你说什么好……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0111.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「别同情我，烦死了」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0083.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「……」"
+   },
+   {
+    "character": "哀川",
+    "text": "「加油啊，翼」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0119.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「这样就可以了」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0075.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「啊，对了。我有东西想交给翼」"
+   },
+   {
+    "character": "哀川",
+    "text": "「稍微等一下」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0130.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「哦、哦哦……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0132.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「都到这时候了，还有东西想给我……？」"
+   },
+   {
+    "character": "",
+    "text": "我正用这不灵光的脑子东想西想，电话铃声就响了起来。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0110.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「那家伙，手机就这么丢下出门了啊」"
+   },
+   {
+    "character": "",
+    "text": "我看向手机，看了眼来电人的名字。"
+   },
+   {
+    "character": "",
+    "text": "……一叶"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0137.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「……」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "怒气涌了上来。"
+   },
+   {
+    "character": "ツバサ",
+    "text": "这家伙不是说过29号要和哀川去看电影吗？"
+   },
+   {
+    "character": "ツバサ",
+    "text": "要是我今天死了，那正好是两天后的日子……"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0136.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "我的死对这帮人不会有任何影响。"
+   },
+   {
+    "character": "ツバサ",
+    "text": "他们会回到一如往常的日常，我的存在什么的，五年后十年后早就忘得一干二净了。"
+   },
+   {
+    "character": "ツバサ",
+    "text": "仿佛自己的存在被看得微不足道，我气得火冒三丈"
+   },
+   {
+    "character": "ツバサ",
+    "text": "真火大。真火大。真火大。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0136.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [],
+  "choices": [
+   {
+    "text": "接电话",
+    "nextScene": 1,
+    "top": 95,
+    "ending": "end4",
+    "endingName": "END4「相思相愛」"
+   },
+   {
+    "text": "不接电话",
+    "nextScene": 167,
+    "top": 157
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0126.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「这样就好，这样就好」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「虽然只有一线希望……但也值得赌一把」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0111.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「而且……这个选择，在哀川和那些医生眼里也能留个好印象呢」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「能以献身而美丽的患者的身份躺上病床」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「反正五年、十年过去，他们早就忘了吧」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0135.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「……睡吧」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0122.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「唔、唔嗯……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0132.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "",
+    "text": "传来敲门的声音。"
+   },
+   {
+    "character": "",
+    "text": "是哀川啊……"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「进来吧」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0075.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「翼，早上好，昨天睡得还好吗？」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「啊，睡得挺好……应该是吧」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0135.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「还有，昨天对不起。说了那么过分的话」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「当时有点不太冷静」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0083.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「……」"
+   },
+   {
+    "character": "哀川",
+    "text": "「我也对不起。没好好考虑翼的处境就冲你发火了」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0120.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「嘛，这段麻烦的关系今天也到头了。一直以来谢谢你」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0078.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「没事没事，会成功的啦……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0124.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「你还真是不负责任啊」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0085.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「这种时候，总不能说『说不定会失败～』吧」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0113.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「那倒也是。那就是说，感觉跟固定台词差不多咯」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0086.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「不，抱歉。说真的，都不知道该跟你说什么好……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0111.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「别同情我，烦死了」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0083.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「……」"
+   },
+   {
+    "character": "哀川",
+    "text": "「加油啊，翼」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0119.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「这样就可以了」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0075.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「啊，对了。我有东西想交给翼」"
+   },
+   {
+    "character": "哀川",
+    "text": "「稍微等一下」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0130.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「哦、哦哦……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0132.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「都到这时候了，还有东西想给我……？」"
+   },
+   {
+    "character": "",
+    "text": "我正用这不灵光的脑子东想西想，电话铃声就响了起来。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0110.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「那家伙，手机就这么丢下出门了啊」"
+   },
+   {
+    "character": "",
+    "text": "我看向手机，看了眼来电人的名字。"
+   },
+   {
+    "character": "",
+    "text": "……一叶"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0137.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「……」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "怒气涌了上来。"
+   },
+   {
+    "character": "ツバサ",
+    "text": "这家伙不是说过29号要和哀川去看电影吗？"
+   },
+   {
+    "character": "ツバサ",
+    "text": "要是我今天死了，那正好是两天后的日子……"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0136.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "我的死对这帮人不会有任何影响。"
+   },
+   {
+    "character": "ツバサ",
+    "text": "他们会回到一如往常的日常，我的存在什么的，五年后十年后早就忘得一干二净了。"
+   },
+   {
+    "character": "ツバサ",
+    "text": "仿佛自己的存在被看得微不足道，我气得火冒三丈"
+   },
+   {
+    "character": "ツバサ",
+    "text": "真火大。真火大。真火大。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0136.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [],
+  "choices": [
+   {
+    "text": "接电话",
+    "nextScene": 1,
+    "top": 95,
+    "ending": "end4",
+    "endingName": "END4「相思相愛」"
+   },
+   {
+    "text": "不接电话",
+    "nextScene": 96,
+    "top": 157
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0126.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「这样就好，这样就好」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「虽然只有一线希望……但也值得赌一把」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0111.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「而且……这个选择，在哀川和那些医生眼里也能留个好印象呢」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「能以献身而美丽的患者的身份躺上病床」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「反正五年、十年过去，他们早就忘了吧」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0135.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「……睡吧」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0122.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「唔、唔嗯……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0132.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "",
+    "text": "传来敲门的声音。"
+   },
+   {
+    "character": "",
+    "text": "是哀川啊……"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「进来吧」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0075.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「翼，早上好，昨天睡得还好吗？」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「啊，睡得挺好……应该是吧」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0135.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「还有，昨天对不起。说了那么过分的话」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「当时有点不太冷静」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0083.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「……」"
+   },
+   {
+    "character": "哀川",
+    "text": "「我也对不起。没好好考虑翼的处境就冲你发火了」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0120.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「嘛，这段麻烦的关系今天也到头了。一直以来谢谢你」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0078.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「没事没事，会成功的啦……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0124.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「你还真是不负责任啊」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0085.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「这种时候，总不能说『说不定会失败～』吧」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0113.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「那倒也是。那就是说，感觉跟固定台词差不多咯」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0086.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「不，抱歉。说真的，都不知道该跟你说什么好……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0111.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「别同情我，烦死了」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0083.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「……」"
+   },
+   {
+    "character": "哀川",
+    "text": "「加油啊，翼」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0119.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「这样就可以了」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0075.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「啊，对了。我有东西想交给翼」"
+   },
+   {
+    "character": "哀川",
+    "text": "「稍微等一下」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0130.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「哦、哦哦……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0132.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「都到这时候了，还有东西想给我……？」"
+   },
+   {
+    "character": "",
+    "text": "我正用这不灵光的脑子东想西想，电话铃声就响了起来。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0110.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「那家伙，手机就这么丢下出门了啊」"
+   },
+   {
+    "character": "",
+    "text": "我看向手机，看了眼来电人的名字。"
+   },
+   {
+    "character": "",
+    "text": "……一叶"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0137.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「……」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "怒气涌了上来。"
+   },
+   {
+    "character": "ツバサ",
+    "text": "这家伙不是说过29号要和哀川去看电影吗？"
+   },
+   {
+    "character": "ツバサ",
+    "text": "要是我今天死了，那正好是两天后的日子……"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0136.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "我的死对这帮人不会有任何影响。"
+   },
+   {
+    "character": "ツバサ",
+    "text": "他们会回到一如往常的日常，我的存在什么的，五年后十年后早就忘得一干二净了。"
+   },
+   {
+    "character": "ツバサ",
+    "text": "仿佛自己的存在被看得微不足道，我气得火冒三丈"
+   },
+   {
+    "character": "ツバサ",
+    "text": "真火大。真火大。真火大。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0136.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [],
+  "choices": [
+   {
+    "text": "接电话",
+    "nextScene": 1,
+    "top": 95,
+    "ending": "end4",
+    "endingName": "END4「相思相愛」"
+   },
+   {
+    "text": "不接电话",
+    "nextScene": 25,
+    "top": 157
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0126.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「这样就好，这样就好」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「虽然只有一线希望……但也值得赌一把」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0111.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「而且……这个选择，在哀川和那些医生眼里也能留个好印象呢」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「能以献身而美丽的患者的身份躺上病床」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「反正五年、十年过去，他们早就忘了吧」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0135.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「……睡吧」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0122.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「唔、唔嗯……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0132.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "",
+    "text": "传来敲门的声音。"
+   },
+   {
+    "character": "",
+    "text": "是哀川啊……"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「进来吧」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0075.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「翼，早上好，昨天睡得还好吗？」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「啊，睡得挺好……应该是吧」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0135.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「还有，昨天对不起。说了那么过分的话」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「当时有点不太冷静」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0083.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「……」"
+   },
+   {
+    "character": "哀川",
+    "text": "「我也对不起。没好好考虑翼的处境就冲你发火了」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0120.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「嘛，这段麻烦的关系今天也到头了。一直以来谢谢你」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0078.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「没事没事，会成功的啦……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0124.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「你还真是不负责任啊」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0085.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「这种时候，总不能说『说不定会失败～』吧」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0113.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「那倒也是。那就是说，感觉跟固定台词差不多咯」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0086.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「不，抱歉。说真的，都不知道该跟你说什么好……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0111.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「别同情我，烦死了」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0083.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「……」"
+   },
+   {
+    "character": "哀川",
+    "text": "「加油啊，翼」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0119.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「这样就可以了」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0075.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「啊，对了。我有东西想交给翼」"
+   },
+   {
+    "character": "哀川",
+    "text": "「稍微等一下」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0130.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「哦、哦哦……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0132.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「都到这时候了，还有东西想给我……？」"
+   },
+   {
+    "character": "",
+    "text": "我正用这不灵光的脑子东想西想，电话铃声就响了起来。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0110.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「那家伙，手机就这么丢下出门了啊」"
+   },
+   {
+    "character": "",
+    "text": "我看向手机，看了眼来电人的名字。"
+   },
+   {
+    "character": "",
+    "text": "……一叶"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0137.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「……」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "怒气涌了上来。"
+   },
+   {
+    "character": "ツバサ",
+    "text": "这家伙不是说过29号要和哀川去看电影吗？"
+   },
+   {
+    "character": "ツバサ",
+    "text": "要是我今天死了，那正好是两天后的日子……"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0136.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "我的死对这帮人不会有任何影响。"
+   },
+   {
+    "character": "ツバサ",
+    "text": "他们会回到一如往常的日常，我的存在什么的，五年后十年后早就忘得一干二净了。"
+   },
+   {
+    "character": "ツバサ",
+    "text": "仿佛自己的存在被看得微不足道，我气得火冒三丈"
+   },
+   {
+    "character": "ツバサ",
+    "text": "真火大。真火大。真火大。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0136.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": []
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0072.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「啊～抱歉！我把手机落下了」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0129.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「诶」"
+   },
+   {
+    "character": "",
+    "text": "哀川没确认来电人就把电话挂了。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0111.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「不接电话没关系吗？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0076.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「没事没事」"
+   },
+   {
+    "character": "哀川",
+    "text": "「比起那个，喏，这个」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0126.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「……」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「留言签名……？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0083.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「是我家里人写的」"
+   },
+   {
+    "character": "哀川",
+    "text": "「以前我们两家是全家都来往的，我家里人也很担心你」"
+   },
+   {
+    "character": "哀川",
+    "text": "「本来还想找翼的朋友也写几句，可我对你的人际关系完全不了解」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0114.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「这样啊……谢谢你」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0075.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「到手术开始前的最后一刻，我都待在这里」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0119.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「我有话想跟医生说，去去就来」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0080.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「？啊啊」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0122.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「喂，医生」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0099.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "主治医",
+    "text": "「早上好，今天也很有精神呢」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0133.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「接下来我就要被你杀死了」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0102.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "主治医",
+    "text": "「……！请不要以失败为前提说话」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0122.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「所以，这个」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0100.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "主治医",
+    "text": "「……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0131.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「开花病的原理，和普通的脑肿瘤一样」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「那样的话，器官捐献应该可以做吧？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0099.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "主治医",
+    "text": "「……嗯，当然可以」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0122.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「能听到这句就够了」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「我早就准备好了」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0101.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "主治医",
+    "text": "「……」"
+   },
+   {
+    "character": "主治医",
+    "text": "「准备一就绪就开始，请稍等」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "还没完。我还没有放弃。"
+   },
+   {
+    "character": "",
+    "text": "人会死两次。第一次是生命终结之时。第二次是被遗忘之时。"
+   },
+   {
+    "character": "",
+    "text": "强烈地祈愿吧，祈愿自己想要活下去。"
+   },
+   {
+    "character": "",
+    "text": "我还想活。我还想活。我还想活。"
+   },
+   {
+    "character": "",
+    "text": "深深地、深深地刻进灵魂里。把我的意志。"
+   },
+   {
+    "character": "哀川",
+    "text": "「唔……好困」"
+   },
+   {
+    "character": "哀川",
+    "text": "「蝉好吵……」"
+   },
+   {
+    "character": "哀川",
+    "text": "「工作……真麻烦啊」"
+   },
+   {
+    "character": "",
+    "text": "翼死后一个月"
+   },
+   {
+    "character": "",
+    "text": "葬礼是我和我家里人办的。"
+   },
+   {
+    "character": "",
+    "text": "该说是太干脆了吗。该怎么说呢。"
+   },
+   {
+    "character": "",
+    "text": "是因为我自己还没能接受翼的死吗，"
+   },
+   {
+    "character": "",
+    "text": "还是因为我根本没感到冲击呢"
+   },
+   {
+    "character": "",
+    "text": "一滴眼泪都没有流。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0017.png",
+  "Img": "spr_0075.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「好，今天上完班，就休假啦～」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0017.png",
+  "Img": "spr_0079.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「一叶说下次想来我家，得收拾一下才行」"
+   },
+   {
+    "character": "哀川",
+    "text": "「还有明天要去书店，买车站前的甜点……」"
+   },
+   {
+    "character": "哀川",
+    "text": "「……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0017.png",
+  "Img": "spr_0083.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「啊，对了。已经不用去了啊」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0017.png",
+  "Img": "spr_0084.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0017.png",
+  "Img": "spr_0087.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「……去上班吧」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0075.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「欢迎光临，是预约过的客人吗？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0088.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "客",
+    "text": "「是的，我是预约了10点的窟子」"
+   },
+   {
+    "character": "哀川",
+    "text": "「那么，您的随身物品就寄存在这边」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0091.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "客",
+    "text": "「谢谢」"
+   },
+   {
+    "character": "哀川",
+    "text": "「今天想怎么剪呢？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0090.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "客",
+    "text": "「啊，我想剪成这张照片这样」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0080.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「失礼一下……好，明白了」"
+   },
+   {
+    "character": "哀川",
+    "text": "「剪得挺狠的呢」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0092.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "客",
+    "text": "「实在太热了，头发好碍事」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0078.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「我懂，最近热得让人怀疑是不是站在铁板上呢」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0091.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "客",
+    "text": "「所以，拜托你了。哀川」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0075.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「好的……」"
+   },
+   {
+    "character": "哀川",
+    "text": "「……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0074.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「……？」"
+   },
+   {
+    "character": "",
+    "text": "我们店里不戴名牌。虽然也有指定发型师，但这位客人是第一次来。"
+   },
+   {
+    "character": "",
+    "text": "她怎么会知道我的名字？"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0081.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「那个，我们是不是在哪里见过？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0089.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "客",
+    "text": "「……？没有，应该是初次见面才对……」"
+   },
+   {
+    "character": "客",
+    "text": "「咦……？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0122.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「我的人生就要在20岁结束了吗。唉」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「这一切都是这具烂透了的身体的错」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「有没有人能跟我换一下啊」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0131.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「或者把我的记忆整个移到别人身体里就好了」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0120.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "",
+    "text": "「器官移植，可分为提供一方的捐赠者，和接受一方的受赠者。」"
+   },
+   {
+    "character": "",
+    "text": "「九成的受赠者都继承了捐赠者的一部分记忆。原理至今不明」"
+   },
+   {
+    "character": "",
+    "text": "「兴趣爱好也常受捐赠者影响。尤其是接受心脏部位移植的受赠者，这一点尤为明显。」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0131.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「哦～」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「如果这是真的，那说不定能占掉别人的身体呢？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0114.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「不错嘛，嗯呵呵～」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「那样就能用新的身体重新开始人生了」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0089.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "",
+    "text": "不可能，那种事。明明脑子里清楚得很。可第六感在告诉我。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0083.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「喂，是你吗？」"
+   },
+   {
+    "character": "哀川",
+    "text": "「……翼」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0093.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "",
+    "text": "面对这句问话，女人微微一笑，"
+   }
+  ]
+ },
+ {
+  "background": "bg_0021.png",
+  "dialogues": [
+   {
+    "character": "客",
+    "text": "「我的名字是美月」"
+   },
+   {
+    "character": "",
+    "text": "她如此回答。"
+   },
+   {
+    "character": "",
+    "text": "END1&nbsp;「DONOR」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "Img": "spr_0072.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「啊～抱歉！我把手机落下了」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "Img": "spr_0129.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「诶」"
+   },
+   {
+    "character": "",
+    "text": "哀川没确认来电人就把电话挂了。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "Img": "spr_0111.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「不接电话没关系吗？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "Img": "spr_0076.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「没事没事」"
+   },
+   {
+    "character": "哀川",
+    "text": "「比起那个，喏，这个」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "Img": "spr_0126.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「……」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「留言签名……？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "Img": "spr_0083.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「是我家里人写的」"
+   },
+   {
+    "character": "哀川",
+    "text": "「以前我们两家是全家都来往的，我家里人也很担心你」"
+   },
+   {
+    "character": "哀川",
+    "text": "「本来还想找翼的朋友也写几句，可我对你的人际关系完全不了解」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "Img": "spr_0114.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「这样啊……谢谢你」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "Img": "spr_0075.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「到手术开始前的最后一刻，我都待在这里」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "Img": "spr_0119.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「我有话想跟医生说，去去就来」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "Img": "spr_0080.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「？啊啊」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0122.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「喂，医生」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0099.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "主治医",
+    "text": "「早上好，今天也很有精神呢」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0133.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「接下来我就要被你杀死了」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0102.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "主治医",
+    "text": "「……！请不要以失败为前提说话」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0122.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「所以，这个」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0100.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "主治医",
+    "text": "「……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0131.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「开花病的原理，和普通的脑肿瘤一样」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「那器官捐献应该可以做到吧？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0099.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "主治医",
+    "text": "「……嗯，当然可以」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0122.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「能听到这个就够了」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「我的准备早就做好了」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0101.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "主治医",
+    "text": "「……」"
+   },
+   {
+    "character": "主治医",
+    "text": "「准备一就绪就开始，请等着吧」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "还没到。我还没有放弃。"
+   },
+   {
+    "character": "",
+    "text": "人会死两次。第一次是生命终结之时。第二次是存在被遗忘之时。"
+   },
+   {
+    "character": "",
+    "text": "强烈地祈愿吧，祈愿想要活下去。"
+   },
+   {
+    "character": "",
+    "text": "我还想活。我还想活。我还想活。"
+   },
+   {
+    "character": "",
+    "text": "向灵魂，向灵魂深处，深深地刻印。把我的意志。"
+   },
+   {
+    "character": "哀川",
+    "text": "「唔……好困」"
+   },
+   {
+    "character": "哀川",
+    "text": "「蝉好吵……」"
+   },
+   {
+    "character": "哀川",
+    "text": "「工作……好麻烦啊」"
+   },
+   {
+    "character": "",
+    "text": "翼死后一个月"
+   },
+   {
+    "character": "",
+    "text": "葬礼是我和我的家人办的。"
+   },
+   {
+    "character": "",
+    "text": "该说是太干脆了，还是该怎么说呢。"
+   },
+   {
+    "character": "",
+    "text": "是因为我自己还没能接受翼的死吗，"
+   },
+   {
+    "character": "",
+    "text": "还是因为我根本没感到震惊呢"
+   },
+   {
+    "character": "",
+    "text": "一滴眼泪都没流。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0017.png",
+  "Img": "spr_0075.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「好，今天上完班，就休息啦～」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0017.png",
+  "Img": "spr_0079.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「一叶说下次想来家里，得收拾一下才行」"
+   },
+   {
+    "character": "哀川",
+    "text": "「还有明天要去书店，买站前的甜点……」"
+   },
+   {
+    "character": "哀川",
+    "text": "「……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0017.png",
+  "Img": "spr_0083.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「啊，对了。已经不用去了来着」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0017.png",
+  "Img": "spr_0084.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0017.png",
+  "Img": "spr_0087.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「……去上班吧」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0075.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「欢迎光临，是预约过的客人吗？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0088.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "客",
+    "text": "「是的，我是预约了10点的窟子」"
+   },
+   {
+    "character": "哀川",
+    "text": "「这样的话，行李就寄存在这边吧」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0091.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "客",
+    "text": "「谢谢」"
+   },
+   {
+    "character": "哀川",
+    "text": "「今天想怎么做呢？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0090.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "客",
+    "text": "「啊，想剪成这张照片的样子」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0080.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「稍等一下……好的，明白了」"
+   },
+   {
+    "character": "哀川",
+    "text": "「要剪得挺短呢」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0092.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "客",
+    "text": "「实在太热了，头发很碍事」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0078.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「我懂，最近热得简直像待在铁板上一样呢」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0091.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "客",
+    "text": "「所以拜托了，哀川」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0075.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「好的……」"
+   },
+   {
+    "character": "哀川",
+    "text": "「……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0074.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「……？」"
+   },
+   {
+    "character": "",
+    "text": "我们店不戴名牌。虽然有指名，但这位客人是第一次来。"
+   },
+   {
+    "character": "",
+    "text": "为什么她会知道我的名字？"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0081.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「那个，我们是在哪里见过吗？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0089.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "客",
+    "text": "「……？没有，应该是初次见面才对……」"
+   },
+   {
+    "character": "客",
+    "text": "「咦……？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0122.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「我的人生就要在20岁结束了吗。唉」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「全都是这具垃圾一样的身体的错」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「有没有人能跟我换一下啊」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0131.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「或者能把我的记忆一起，移到别人的身体里就好了」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0120.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "",
+    "text": "「器官移植分为提供方的供体和接受方的受体。」"
+   },
+   {
+    "character": "",
+    "text": "「九成受体都继承了供体的一部分记忆。原理至今不明」"
+   },
+   {
+    "character": "",
+    "text": "「兴趣爱好也常受供体影响。尤其是接受了心脏部分移植的受体，这种表现尤为显著。」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0131.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「哦」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「如果这是真的，说不定能抢占别人的身体呢？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0114.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「不错嘛，嗯呵呵～」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「那样就能用新的身体重新开始人生了」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0089.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "",
+    "text": "不可能，那种事。明明脑子里明白。第六感却在告诉我。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0083.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「喂，是你吗？」"
+   },
+   {
+    "character": "哀川",
+    "text": "「……翼」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0093.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "",
+    "text": "面对这个提问，女人莞尔一笑，"
+   }
+  ]
+ },
+ {
+  "background": "bg_0021.png",
+  "dialogues": [
+   {
+    "character": "客",
+    "text": "「我的名字是美月」"
+   },
+   {
+    "character": "",
+    "text": "这样回答道。"
+   },
+   {
+    "character": "",
+    "text": "END1&nbsp;「DONOR」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "Img": "spr_0072.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「啊～抱歉！手机忘在那儿了」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "Img": "spr_0129.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「诶」"
+   },
+   {
+    "character": "",
+    "text": "哀川没确认来电人就把电话挂了。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "Img": "spr_0111.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「不用打回去吗？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "Img": "spr_0076.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「不用不用」"
+   },
+   {
+    "character": "哀川",
+    "text": "「比起那个，这个」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "Img": "spr_0126.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「……」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「留言色纸……？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "Img": "spr_0083.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「让我家人写的」"
+   },
+   {
+    "character": "哀川",
+    "text": "「以前两家是全家交情，我家人也很担心你啊」"
+   },
+   {
+    "character": "哀川",
+    "text": "「本来想请翼的朋友们也写点，可我对你的交友圈完全不了解啊」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "Img": "spr_0114.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「这样啊……谢谢」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "Img": "spr_0075.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「直到手术开始前的最后一刻，我都待在这里」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "Img": "spr_0119.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「我有点话要跟医生说，去一趟」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "Img": "spr_0080.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「？哦」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0122.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「喂，医生」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0099.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "主治医",
+    "text": "「早上好，今天也很有精神呢」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0133.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「接下来我就要被你杀死了」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0102.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "主治医",
+    "text": "「……！请不要以失败为前提说话」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0122.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「所以，这个」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0100.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "主治医",
+    "text": "「……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0131.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「开花病的原理，和普通的脑肿瘤一样」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「那器官捐献应该可以做到吧？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0099.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "主治医",
+    "text": "「……嗯，当然可以」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0122.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「能听到这个就够了」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「我的准备早就做好了」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0015.png",
+  "Img": "spr_0101.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "主治医",
+    "text": "「……」"
+   },
+   {
+    "character": "主治医",
+    "text": "「准备一就绪就开始，请等着吧」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0038.png",
+  "dialogues": [
+   {
+    "character": "",
+    "text": "还没到。我还没有放弃。"
+   },
+   {
+    "character": "",
+    "text": "人会死两次。第一次是生命终结之时。第二次是存在被遗忘之时。"
+   },
+   {
+    "character": "",
+    "text": "强烈地祈愿吧，祈愿想要活下去。"
+   },
+   {
+    "character": "",
+    "text": "我还想活。我还想活。我还想活。"
+   },
+   {
+    "character": "",
+    "text": "向灵魂，向灵魂深处，深深地刻印。把我的意志。"
+   },
+   {
+    "character": "哀川",
+    "text": "「唔……好困」"
+   },
+   {
+    "character": "哀川",
+    "text": "「蝉好吵……」"
+   },
+   {
+    "character": "哀川",
+    "text": "「工作……好麻烦啊」"
+   },
+   {
+    "character": "",
+    "text": "翼死后一个月"
+   },
+   {
+    "character": "",
+    "text": "葬礼是我和我的家人办的。"
+   },
+   {
+    "character": "",
+    "text": "该说是太干脆了，还是该怎么说呢。"
+   },
+   {
+    "character": "",
+    "text": "是因为我自己还没能接受翼的死吗，"
+   },
+   {
+    "character": "",
+    "text": "还是因为我根本没感到震惊呢"
+   },
+   {
+    "character": "",
+    "text": "一滴眼泪都没流。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0017.png",
+  "Img": "spr_0075.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「好，今天上完班，就休息啦～」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0017.png",
+  "Img": "spr_0079.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「一叶说下次想来家里，得收拾一下才行」"
+   },
+   {
+    "character": "哀川",
+    "text": "「还有明天要去书店，买站前的甜点……」"
+   },
+   {
+    "character": "哀川",
+    "text": "「……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0017.png",
+  "Img": "spr_0083.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「啊，对了。已经不用去了来着」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0017.png",
+  "Img": "spr_0084.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0017.png",
+  "Img": "spr_0087.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「……去上班吧」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0075.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「欢迎光临，是预约过的客人吗？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0088.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "客",
+    "text": "「是的，我是预约了10点的窟子」"
+   },
+   {
+    "character": "哀川",
+    "text": "「这样的话，行李就寄存在这边吧」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0091.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "客",
+    "text": "「谢谢」"
+   },
+   {
+    "character": "哀川",
+    "text": "「今天想怎么做呢？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0090.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "客",
+    "text": "「啊，想剪成这张照片的样子」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0080.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「稍等一下……好的，明白了」"
+   },
+   {
+    "character": "哀川",
+    "text": "「要剪得挺短呢」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0092.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "客",
+    "text": "「实在太热了，头发很碍事」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0078.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「我懂，最近热得简直像待在铁板上一样呢」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0091.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "客",
+    "text": "「所以拜托了，哀川」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0075.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「好的……」"
+   },
+   {
+    "character": "哀川",
+    "text": "「……」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0074.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「……？」"
+   },
+   {
+    "character": "",
+    "text": "我们店不戴名牌。虽然有指名，但这位客人是第一次来。"
+   },
+   {
+    "character": "",
+    "text": "为什么她会知道我的名字？"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0081.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「那个，我们是在哪里见过吗？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0089.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "客",
+    "text": "「……？没有，应该是初次见面才对……」"
+   },
+   {
+    "character": "客",
+    "text": "「咦……？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0122.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「我的人生就要在20岁结束了吗。唉」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「全都是这具垃圾一样的身体的错」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「有没有人能跟我换一下啊」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0131.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「或者能把我的记忆一起，移到别人的身体里就好了」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0120.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "",
+    "text": "「器官移植分为提供方的供体和接受方的受体。」"
+   },
+   {
+    "character": "",
+    "text": "「九成受体都继承了供体的一部分记忆。原理至今不明」"
+   },
+   {
+    "character": "",
+    "text": "「兴趣爱好也常受供体影响。尤其是接受了心脏部分移植的受体，这种表现尤为显著。」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0131.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「哦」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「如果这是真的，说不定能抢占别人的身体呢？」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0039.png",
+  "Img": "spr_0114.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "ツバサ",
+    "text": "「不错嘛，嗯呵呵～」"
+   },
+   {
+    "character": "ツバサ",
+    "text": "「那样就能用新的身体重新开始人生了」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0089.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "",
+    "text": "不可能，那种事。明明脑子里明白。第六感却在告诉我。"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0083.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "哀川",
+    "text": "「喂，是你吗？」"
+   },
+   {
+    "character": "哀川",
+    "text": "「……翼」"
+   }
+  ]
+ },
+ {
+  "background": "bg_0014.png",
+  "Img": "spr_0093.png",
+  "ImgTop": 0,
+  "ImgLeft": 0,
+  "dialogues": [
+   {
+    "character": "",
+    "text": "面对这个提问，女人莞尔一笑，"
+   }
+  ]
+ },
+ {
+  "background": "bg_0021.png",
+  "dialogues": [
+   {
+    "character": "客",
+    "text": "「我的名字是美月」"
+   },
+   {
+    "character": "",
+    "text": "这样回答道。"
+   },
+   {
+    "character": "",
+    "text": "END1&nbsp;「DONOR」",
+    "ending": "b001",
+    "endingName": "END1「DONOR」"
+   }
+  ]
+ }
+]
